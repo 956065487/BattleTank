@@ -1,0 +1,98 @@
+[gd_scene format=3 uid="uid://duhgk8viynmtd"]
+
+[ext_resource type="Script" uid="uid://b4l2031khww1t" path="res://script/StartGame.cs" id="1_rnu6v"]
+[ext_resource type="Texture2D" uid="uid://b0sx8udpgxco7" path="res://sprite/tank/tank_main1.png" id="2_asqhx"]
+[ext_resource type="Texture2D" uid="uid://df5vssg3wotyl" path="res://sprite/tank/tank_main2.png" id="3_4ddfd"]
+[ext_resource type="Texture2D" uid="uid://bjoiab8b3guwj" path="res://sprite/battle_city.png" id="4_4ddfd"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_rnu6v"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_asqhx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_4ddfd")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="Animation" id="Animation_4ddfd"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("main/tankAni:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("main:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_asqhx"]
+resource_name = "move"
+length = 3.0333333
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("main/tankAni:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("main:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(512, 0), Vector2(0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_4ddfd"]
+_data = {
+&"RESET": SubResource("Animation_4ddfd"),
+&"move": SubResource("Animation_asqhx")
+}
+
+[node name="StartGame" type="Node2D" unique_id=1313583207]
+script = ExtResource("1_rnu6v")
+
+[node name="main" type="Node2D" parent="." unique_id=198045834]
+
+[node name="tankAni" type="AnimatedSprite2D" parent="main" unique_id=498470397]
+position = Vector2(171, 188)
+rotation = 1.5707964
+sprite_frames = SubResource("SpriteFrames_rnu6v")
+
+[node name="Sprite2D" type="Sprite2D" parent="main" unique_id=1764329691]
+position = Vector2(256, 101)
+texture = ExtResource("4_4ddfd")
+
+[node name="PlayerAni" type="AnimationPlayer" parent="." unique_id=1153221702]
+libraries/ = SubResource("AnimationLibrary_4ddfd")
