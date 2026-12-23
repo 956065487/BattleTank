@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://3ufdiy2fajqk"
-path="res://.godot/imported/ice.png-19e328c94c511293cc1e2bee7fcd0431.ctex"
+uid="uid://ctkm15my373vo"
+path="res://.godot/imported/brick.png-e3780c0285f3e97035312492df18933b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprite/ice.png"
-dest_files=["res://.godot/imported/ice.png-19e328c94c511293cc1e2bee7fcd0431.ctex"]
+source_file="res://sprite/brick/brick.png"
+dest_files=["res://.godot/imported/brick.png-e3780c0285f3e97035312492df18933b.ctex"]
 
 [params]
 

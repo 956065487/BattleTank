@@ -129,6 +129,12 @@ public partial class StartGame : Node2D
      */
     private void StartGameInSelectedMod()
     {
+        //TODO:按选择的模式进入对应游戏模式
+        if (_selectedMode == Mode.P1 || _selectedMode == Mode.P2)
+        {
+            // 单人模式或者双人模式
+            throw new NotImplementedException();
+        }
         throw new NotImplementedException();
     }
 

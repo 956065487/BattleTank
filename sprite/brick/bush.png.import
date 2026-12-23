@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c3nud36fkki3i"
-path="res://.godot/imported/water1.png-01e7c0ab2e165f35b9de0f3297e3c4b4.ctex"
+uid="uid://bd2ppd76avhll"
+path="res://.godot/imported/bush.png-3714248677cbf066a4a5c4cd2919f15b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprite/water1.png"
-dest_files=["res://.godot/imported/water1.png-01e7c0ab2e165f35b9de0f3297e3c4b4.ctex"]
+source_file="res://sprite/brick/bush.png"
+dest_files=["res://.godot/imported/bush.png-3714248677cbf066a4a5c4cd2919f15b.ctex"]
 
 [params]
 

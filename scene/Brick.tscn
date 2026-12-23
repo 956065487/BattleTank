@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://cc2odvxbx41a8"]
+
+[ext_resource type="Texture2D" uid="uid://ctkm15my373vo" path="res://sprite/brick/brick.png" id="1_gvtyh"]
+[ext_resource type="Script" uid="uid://c2yi5qqtkyu3c" path="res://script/Brick.cs" id="1_n7gow"]
+[ext_resource type="Texture2D" uid="uid://cyjovgktfw63s" path="res://sprite/brick/stone.png" id="2_dp1bb"]
+[ext_resource type="Texture2D" uid="uid://c3nud36fkki3i" path="res://sprite/brick/water1.png" id="3_ihuob"]
+[ext_resource type="Texture2D" uid="uid://bndxtfet0iglo" path="res://sprite/brick/water2.png" id="4_fqtp1"]
+[ext_resource type="Texture2D" uid="uid://bd2ppd76avhll" path="res://sprite/brick/bush.png" id="5_fqtp1"]
+[ext_resource type="Texture2D" uid="uid://3ufdiy2fajqk" path="res://sprite/brick/ice.png" id="6_acq6b"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_t31us"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_acq6b"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_dp1bb"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_gvtyh")
+}],
+"loop": 1,
+"name": &"0",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_dp1bb")
+}],
+"loop": 1,
+"name": &"1",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_ihuob")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_fqtp1")
+}],
+"loop": 1,
+"name": &"2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_fqtp1")
+}],
+"loop": 1,
+"name": &"3",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_acq6b")
+}],
+"loop": 1,
+"name": &"4",
+"speed": 5.0
+}]
+
+[node name="Brick" type="Area2D" unique_id=967485674]
+script = ExtResource("1_n7gow")
+
+[node name="Shape" type="CollisionShape2D" parent="." unique_id=1004907104]
+shape = SubResource("RectangleShape2D_t31us")
+
+[node name="Ani" type="AnimatedSprite2D" parent="." unique_id=1785208320]
+material = SubResource("ShaderMaterial_acq6b")
+sprite_frames = SubResource("SpriteFrames_dp1bb")
+animation = &"0"
