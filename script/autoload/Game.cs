@@ -8,13 +8,28 @@ public partial class Game : Node
     #region enum
 
     //方块类型 0-砖块 1-石头 2-水 3-草丛 4-冰块
-    enum BrickType
+    public enum BrickType
     {
-        Wall,Stone,Water,Bush,Ice
+        Wall = 0,
+        Stone,
+        Water,
+        Bush,
+        Ice
+    }
+
+    //对象类型  玩家，敌人，砖块，基地，子弹，奖励
+    public enum ObjType
+    {
+        Player = 1001,
+        Enemy,
+        Brick,
+        Base,
+        Bullet,
+        Bonus
     }
 
     #endregion
-    
+
     public override void _Ready()
     {
         Instance = this;

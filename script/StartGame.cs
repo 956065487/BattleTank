@@ -2,7 +2,7 @@ using Godot;
 using System;
 using System.Collections;
 
-public partial class StartGame : Node2D
+public partial class StartGame : Node2D 
 {
     #region 基础数据成员变量
 
@@ -90,10 +90,9 @@ public partial class StartGame : Node2D
 
 
     #region 自定义方法
-
-    // 设置当前模式为
+    
     /**
-     * 尚未实现
+     * 设置当前模式为
      */
     private void SetMode(int currentIndex)
     {

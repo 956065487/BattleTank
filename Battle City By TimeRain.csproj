@@ -4,4 +4,7 @@
     <EnableDynamicLoading>true</EnableDynamicLoading>
     <RootNamespace>BattleCityByTimeRain</RootNamespace>
   </PropertyGroup>
+  <ItemGroup>
+    <Folder Include="script\Interface\" />
+  </ItemGroup>
 </Project>

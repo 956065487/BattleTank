@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://ctkm15my373vo" path="res://sprite/brick/brick.png" id="1_gvtyh"]
 [ext_resource type="Script" uid="uid://c2yi5qqtkyu3c" path="res://script/Brick.cs" id="1_n7gow"]
 [ext_resource type="Texture2D" uid="uid://cyjovgktfw63s" path="res://sprite/brick/stone.png" id="2_dp1bb"]
+[ext_resource type="Shader" uid="uid://bj6cjlt3xa322" path="res://shader/Brick.gdshader" id="2_jrrtu"]
 [ext_resource type="Texture2D" uid="uid://c3nud36fkki3i" path="res://sprite/brick/water1.png" id="3_ihuob"]
 [ext_resource type="Texture2D" uid="uid://bndxtfet0iglo" path="res://sprite/brick/water2.png" id="4_fqtp1"]
 [ext_resource type="Texture2D" uid="uid://bd2ppd76avhll" path="res://sprite/brick/bush.png" id="5_fqtp1"]
@@ -10,7 +11,10 @@
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_t31us"]
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_acq6b"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_n7gow"]
+resource_local_to_scene = true
+shader = ExtResource("2_jrrtu")
+shader_parameter/block = Color(0.1, 0.1, 0.1, 0.1)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_dp1bb"]
 animations = [{
@@ -65,6 +69,8 @@ script = ExtResource("1_n7gow")
 shape = SubResource("RectangleShape2D_t31us")
 
 [node name="Ani" type="AnimatedSprite2D" parent="." unique_id=1785208320]
-material = SubResource("ShaderMaterial_acq6b")
+material = SubResource("ShaderMaterial_n7gow")
 sprite_frames = SubResource("SpriteFrames_dp1bb")
 animation = &"0"
+
+[connection signal="area_entered" from="." to="." method="OnAreaEntered"]
