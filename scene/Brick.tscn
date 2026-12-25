@@ -71,6 +71,6 @@ shape = SubResource("RectangleShape2D_t31us")
 [node name="Ani" type="AnimatedSprite2D" parent="." unique_id=1785208320]
 material = SubResource("ShaderMaterial_n7gow")
 sprite_frames = SubResource("SpriteFrames_dp1bb")
-animation = &"0"
+animation = &"1"
 
 [connection signal="area_entered" from="." to="." method="OnAreaEntered"]

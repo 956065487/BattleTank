@@ -21,6 +21,7 @@ public partial class Brick : Area2D
 
     public override void _Ready()
     {
+        InitMemberVar();
         SetType(_brickType);
     }
 
@@ -71,12 +72,15 @@ public partial class Brick : Area2D
 
     /**
      * 信号
-     * 碰撞砖块检测处理
+     * 碰撞砖块检测处理（子弹击中砖块）
      */
-    public void OnAreaEntered()
+    public void OnAreaEntered(Area2D area)
     {
-        
-        
+        if (area is Bullet bullet && bullet.ObjType == Game.ObjType.Bullet)
+        {
+            //如果进入的是子弹类型
+            
+        }
         
     }
 }

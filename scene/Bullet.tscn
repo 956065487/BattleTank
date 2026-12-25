@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://cscxe82g40l3s"]
+
+[ext_resource type="Script" uid="uid://2mvy7ut13jh8" path="res://script/Bullet.cs" id="1_bgrr2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pjome"]
+
+[node name="Bullet" type="Area2D" unique_id=1558045521]
+script = ExtResource("1_bgrr2")
+
+[node name="Shape" type="CollisionShape2D" parent="." unique_id=866938868]
+shape = SubResource("RectangleShape2D_pjome")
