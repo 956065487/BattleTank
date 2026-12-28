@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://uhstu5ua7iwr"]
+
+[ext_resource type="Script" uid="uid://b8qjxwtfyk0k3" path="res://test/testScript/TestNode.cs" id="1_0opbl"]
+[ext_resource type="PackedScene" uid="uid://cc2odvxbx41a8" path="res://scene/Brick.tscn" id="2_t650p"]
+[ext_resource type="PackedScene" uid="uid://cscxe82g40l3s" path="res://scene/Bullet.tscn" id="3_t650p"]
+
+[node name="TestNode" type="Node2D" unique_id=1731647598]
+script = ExtResource("1_0opbl")
+
+[node name="Wall" parent="." unique_id=967485674 instance=ExtResource("2_t650p")]
+position = Vector2(260, 128)
+
+[node name="Stone" parent="." unique_id=539670950 instance=ExtResource("2_t650p")]
+position = Vector2(263, 193)
+
+[node name="Bullet" parent="." unique_id=1558045521 instance=ExtResource("3_t650p")]
+position = Vector2(42, 195)
+scale = Vector2(2.4114337, 2.6604524)
+
+[node name="Bullet2" parent="." unique_id=1219961696 instance=ExtResource("3_t650p")]
+position = Vector2(41, 128)

@@ -28,6 +28,16 @@ public partial class Game : Node
         Bonus
     }
 
+    //子弹威力
+    public enum BulletPower{
+        Normal,Fast,Super
+    }
+    
+    //方向
+    public enum Dir{
+        Up,Down,Left,Right
+    }
+    
     #endregion
 
     public override void _Ready()
