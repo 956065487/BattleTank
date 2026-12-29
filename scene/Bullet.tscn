@@ -22,6 +22,8 @@ script = ExtResource("1_bgrr2")
 [node name="Shape" type="CollisionShape2D" parent="." unique_id=866938868]
 shape = SubResource("RectangleShape2D_pjome")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=469128212]
+[node name="BulletSprite2D" type="AnimatedSprite2D" parent="." unique_id=469128212]
 sprite_frames = SubResource("SpriteFrames_5shhx")
 animation = &"bullet"
+
+[node name="SoundPlayer" type="AudioStreamPlayer2D" parent="." unique_id=590212639]
