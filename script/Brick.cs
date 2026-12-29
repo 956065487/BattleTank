@@ -1,9 +1,12 @@
 using Godot;
 using System;
 
+/**
+ * 砖块的相关逻辑
+ * 方块类型 0-砖块 1-石头 2-水 3-草丛 4-冰块
+ */
 public partial class Brick : Area2D
 {
-    //TODO 砖块的实现 砖块实现完成后，去做地图编辑器\
     private Game.BrickType _brickType;  //砖块类型
     private Game.ObjType _objType;  //对象类型
     private AnimatedSprite2D _ani;  //动画节点
